@@ -1,5 +1,3 @@
----
-
 # 🔌 API Security Vulnerability Assessment Report
 
 **Intern Name:** Yuvaraj
